@@ -9,7 +9,7 @@ description = "Cadence-relative liveness monitoring for daemon fleets - recomput
 readme = "README.md"
 requires-python = ">=3.11"
 license = {text = "MIT"}
-authors = [{name = "ADZ"}]
+authors = [{name = "Wilshaw"}]
 
 [project.urls]
 Repository = "https://github.com/Wilshawdirect/daemon-sentry"
