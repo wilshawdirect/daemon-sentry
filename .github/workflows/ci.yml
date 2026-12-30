@@ -18,3 +18,8 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - run: pip install -r requirements.txt
       - run: python -m daemonsentry --self-test
+      - name: installed version matches __version__
+        run: |
+          pip install .
+          cd "$RUNNER_TEMP"
+          python -c "import daemonsentry as d; from importlib.metadata import version as v; assert v('daemon-sentry') == d.__version__, (v('daemon-sentry'), d.__version__)"

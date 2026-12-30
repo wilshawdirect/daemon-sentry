@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- `daemonsentry.__version__` said 1.0.0 while the package was 0.1.0. The package now takes its version from the module, and CI compares the two.
 - `retire()` / `unretire()` (CLI `retire`, `unretire`): a decommissioned or moved daemon reads `retired` (clean exit), never speaks for
   the fleet while another host's row is active, and a fresh heartbeat ends the retirement. Existing SQLite stores gain the column in place.
 - Work-driven daemons: `census(pending_work={name: oldest_pending_age_s | None})` (CLI `--pending NAME=SECONDS|none`) turns a late or
